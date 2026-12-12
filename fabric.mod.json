@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "lift-blocks",
+	"version": "${version}",
+	"name": "Lift Blocks",
+	"description": "Press C to toggle block lifting. Right-click blocks to make them float.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.ExampleMod"],
+		"client": ["com.example.client.ExampleModClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
